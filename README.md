@@ -114,7 +114,7 @@ aberto através de um controlo próprio.
 FONTES DE CONTEÚDOS E RECURSOS - IEFP
 
 - [Homepage oficial](https://www.iefp.pt/)
-- [Ficha do Serviço de Formação Profissional de Rio Meão] (https://iefponline.iefp.pt/IEFP/centros-emprego-detalhe.do?idcentro=33)
+- [Ficha do Serviço de Formação Profissional de Rio Meão] [(https://iefponline.iefp.pt/IEFP/centros-emprego-detalhe.do?idcentro=33)](https://iefponline.iefp.pt/IEFP/centros-emprego-detalhe.do?idcentro=33)
 - [Oferta formativa de Rio Meão](https://iefponline.iefp.pt/IEFP/pesquisas/search.do?cat=ofertaFormacao&ccentro=195)
 - [Notícias](https://www.iefp.pt/noticias)
 - [Eventos](https://www.iefp.pt/eventos)
