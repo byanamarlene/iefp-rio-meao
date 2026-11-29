@@ -3,7 +3,7 @@ IDENTIFICAÇÃO
 - Nome: Ana Marlene Tavares da Silva
 - Turma: 26.0043 - UX_UI
 - Projeto: Redesign do website IEFP Rio Meão
-- Website publicado:
+- Website publicado: https://byanamarlene.github.io/iefp-rio-meao/
 - Repositório: https://github.com/byanamarlene/iefp-rio-meao/tree/main
 
 DESCRIÇÃO DO PROJETO
