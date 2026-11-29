@@ -3,7 +3,7 @@ IDENTIFICAÇÃO
 - Turma: 26.0043 - UX_UI
 - Projeto: Redesign do website IEFP Rio Meão
 - Website publicado:
-- Repositório:
+- Repositório: https://github.com/byanamarlene/iefp-rio-meao/tree/main
 
 DESCRIÇÃO DO PROJETO
 Este projeto foi desenvolvido no âmbito da formação de UX/UI e consiste
